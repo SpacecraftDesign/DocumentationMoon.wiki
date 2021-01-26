@@ -9,8 +9,8 @@ Acronyms: (TBD) To Be Determined/Defined ; .
 ## Monday 1/25/21; 530-6pm
 * Attendance: Gabe will be missing meeting just for today, has sent in 24h notice.
 * Objectives: incorporate GP1 feedback from Marcus, submit GP1 on Canvas. Look ahead to GP2 planning/reading/assignments if we have time.
-* Accomplishments: TBD
-* To-Do: TBD
+* Accomplishments: Feedback/fixes incorporated (minor typos/clarification). GP1 submitted by Gabe. Meeting adjourned early.
+* To-Do: Read up on GP2, come ready to discuss on Thursday meeting > everyone (o).
 ## Sunday 1/24/21; 4-530pm
 * Attendance: none absent.
 * Objectives: finish Group Project 1.
