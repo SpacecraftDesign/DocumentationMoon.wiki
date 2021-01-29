@@ -6,6 +6,11 @@
 # Meeting Minutes
 Item status: (x) completed; (o) open.
 Acronyms: (TBD) To Be Determined/Defined ; .
+## Thursday 1/28/21; 5-530pm
+* Attendance: All but Kyle, Chris (excused).
+* Objectives: Bring and discuss payload ideas.
+* Achieved: 3 ideas. Volatile thermal harvester; power generator using solar wind; mobile luminosity surveyor to characterize solar profile. 
+* To-Do: Look into primary motivators for Moon exploration so we can make an informed decision for payload selection. Be ready to discuss on Monday and send final ranked list to Marc for review. Payload selection will happen on Tuesday, then on Thursday we will populate quad chart with other aspects of the rover bus.
 ## Monday 1/25/21; 530-6pm
 * Attendance: Gabe will be missing meeting just for today, has sent in 24h notice.
 * Objectives: incorporate GP1 feedback from Marcus, submit GP1 on Canvas. Look ahead to GP2 planning/reading/assignments if we have time.
