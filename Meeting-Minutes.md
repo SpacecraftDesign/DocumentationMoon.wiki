@@ -6,6 +6,11 @@
 # Meeting Minutes
 Item status: (x) completed; (o) open.
 Acronyms: (TBD) To Be Determined/Defined ; .
+## Thursday 2/4/21; 5-630pm
+* Attendance: All
+* Objectives: Discuss updates to problem statement, populate mass budget, layout quad chart.
+* Achieved: Incorporated latest instructions from teaching team to pivot focus to ALSEP follow-on experiment. Researched components and discovered we are underweight but pushing it on power. Made systems level choices to size power systems accordingly.
+* To-Do: Final touches on quad chart, send to Marcus for feedback.
 ## Monday 2/1/21; 530-6pm
 * Attendance: All
 * Objectives: Discuss literature review findings and narrow down mission concept.
