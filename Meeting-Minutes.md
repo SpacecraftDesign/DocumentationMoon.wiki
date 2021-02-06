@@ -11,7 +11,7 @@ Acronyms: (TBD) To Be Determined/Defined ; .
 * Objectives: Finalize quad chart, present to teaching team.
 * Achieved: Added references, links to master brainstorming document and budget/calcs sheets. Received positive feedback and submitted to Gradescope and Canvas.
 * To-do: rest up over the weekend, come ready to step into the next phase on Monday.
-## Thursday 2/4/21; 5-630pm
+## Thursday 2/4/21; 4-515pm
 * Attendance: All
 * Objectives: Discuss updates to problem statement, populate mass budget, layout quad chart.
 * Achieved: Incorporated latest instructions from teaching team to pivot focus to ALSEP follow-on experiment. Researched components and discovered we are underweight but pushing it on power. Made systems level choices to size power systems accordingly.
