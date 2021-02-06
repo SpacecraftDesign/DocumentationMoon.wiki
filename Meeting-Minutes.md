@@ -6,6 +6,11 @@
 # Meeting Minutes
 Item status: (x) completed; (o) open.
 Acronyms: (TBD) To Be Determined/Defined ; .
+## Friday 2/5/21; 5-630pm
+* Attendance: All
+* Objectives: Finalize quad chart, present to teaching team.
+* Achieved: Added references, links to master brainstorming document and budget/calcs sheets. Received positive feedback and submitted to Gradescope and Canvas.
+* To-do: rest up over the weekend, come ready to step into the next phase on Monday.
 ## Thursday 2/4/21; 5-630pm
 * Attendance: All
 * Objectives: Discuss updates to problem statement, populate mass budget, layout quad chart.
